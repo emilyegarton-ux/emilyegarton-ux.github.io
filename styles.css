@@ -227,76 +227,83 @@ a {
 .pill-designer { top: 46%; right: -8%; animation-duration: 5s; animation-delay: 1.4s; }
 .pill-leader { bottom: 8%; right: 8%; animation-duration: 4.8s; animation-delay: 0.7s; }
 
-/* Project cards */
+/* Project cards
+   Each thumbnail PNG (780x558) is a full Figma card export: a white card at
+   60,60 to 720,418 plus its shadow. The card below shows exactly that region
+   and puts the text in the empty left side. */
 
 .projects {
   padding: 40px 0 80px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
 }
 
 .project-card {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  height: 190px;
+  display: block;
+  aspect-ratio: 660 / 358;
+  container-type: inline-size;
   background: #fff;
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-md);
-  padding: 28px;
+  border-radius: 10px;
   overflow: hidden;
+  box-shadow: 0 18px 40px rgba(60, 40, 100, 0.07);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.project-card:hover {
+.project-card:hover,
+.project-card:focus-visible {
   transform: translateY(-4px);
-  box-shadow: 0 16px 30px rgba(60, 40, 100, 0.08);
+  box-shadow: 0 24px 44px rgba(60, 40, 100, 0.12);
 }
 
-.project-card-text {
-  position: relative;
-  z-index: 2;
-  max-width: 60%;
-  display: flex;
-  flex-direction: column;
-}
-
-.project-eyebrow {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--blue-text);
-  margin-bottom: 14px;
-  display: block;
+.project-card:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 3px;
 }
 
 .project-thumb {
   position: absolute;
-  top: -6%;
-  right: -8%;
-  z-index: 1;
+  width: 118.18%;    /* 780 / 660 */
+  left: -9.09%;      /* 60 / 660 */
+  top: -16.76%;      /* 60 / 358 */
+  z-index: 0;
 }
 
 .project-thumb img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
 }
 
-.project-thumb--nav img { object-position: 72% 22%; }
-.project-thumb--bec img { object-position: 68% 22%; }
-.project-thumb--leadership img { object-position: 85% 85%; }
+.project-card-text {
+  position: relative;
+  z-index: 1;
+  max-width: 47%;
+  padding: 6.5cqw 0 0 6.5cqw;
+}
+
+.project-eyebrow {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(11px, 3.6cqw, 15px);
+  font-weight: 500;
+  color: #3fa9f5;
+  margin-bottom: 4cqw;
+}
 
 .project-card h3 {
-  font-size: 18px;
-  margin-bottom: 6px;
-  line-height: 1.28;
+  font-size: clamp(14px, 4.7cqw, 22px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 1cqw;
 }
 
 .project-tag {
-  font-size: 13px;
-  color: var(--text-muted);
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(12px, 4cqw, 18px);
+  font-weight: 400;
+  color: #8a96ad;
 }
 
 /* Footer */
@@ -343,10 +350,6 @@ a {
   .floating-pill,
   .deco-icon {
     display: none;
-  }
-
-  .projects {
-    grid-template-columns: 1fr;
   }
 
   .footer-inner {
