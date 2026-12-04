@@ -401,13 +401,25 @@ body.case-study {
 
 .image-card { margin-left: 0; margin-right: 0; }
 
-.before-after .image-card { margin: 0 0 20px; }
+.before-after {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 0 0 12px;
+}
 
-/* Show the top of the tall "after" screenshot, level with the "before" bar */
-.before-after .image-card:last-child img {
-  max-height: 440px;
-  object-fit: cover;
-  object-position: top left;
+.before-after .image-card { margin: 0; }
+
+/* Same-size frames, so a wide top bar and a tall sidebar sit evenly side by side */
+.before-after .image-card img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #f6f4fa;
+  padding: 12px;
+}
+
+@media (max-width: 760px) {
+  .before-after { grid-template-columns: 1fr; }
 }
 
 .reflection-list {
