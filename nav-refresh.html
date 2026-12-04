@@ -6,6 +6,8 @@
 <title>Product Navigation Refresh — Emily Garton</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="case-study.css">
+<link rel="stylesheet" href="components/double-diamond.css">
+<script src="components/double-diamond.js" defer></script>
 </head>
 <body class="case-study">
 
@@ -64,33 +66,28 @@
 
   <section class="case-section">
     <span class="stage-pill stage-pill--discovery">Overview</span>
-    <h2>Process: The double diamond</h2>
+    <div class="heading-with-link">
+      <h2>Process: The double diamond</h2>
+      <a class="external-link" href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/" target="_blank" rel="noopener">External resource:<br>Learn more about the double diamond</a>
+    </div>
 
-    <svg class="diamond-diagram" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
-      <text x="10" y="115" font-family="Poppins, sans-serif" font-size="16" font-weight="600" fill="#1b2440">Challenge</text>
-      <line x1="100" y1="110" x2="150" y2="110" stroke="#c9bdf0" stroke-width="2" marker-end="url(#arrow)"/>
-
-      <polygon points="160,110 280,40 400,110 280,180" fill="none" stroke="#8b5cf6" stroke-width="2"/>
-      <text x="175" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DISCOVER</text>
-      <text x="320" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DEFINE</text>
-
-      <line x1="400" y1="110" x2="450" y2="110" stroke="#c9bdf0" stroke-width="2" marker-end="url(#arrow)"/>
-
-      <polygon points="460,110 580,40 700,110 580,180" fill="none" stroke="#8b5cf6" stroke-width="2"/>
-      <text x="470" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DEVELOP</text>
-      <text x="615" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DELIVER</text>
-
-      <line x1="700" y1="110" x2="750" y2="110" stroke="#c9bdf0" stroke-width="2" marker-end="url(#arrow)"/>
-      <text x="758" y="115" font-family="Poppins, sans-serif" font-size="16" font-weight="600" fill="#1b2440">Outcome</text>
-
-      <defs>
-        <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
-          <path d="M0,0 L8,4 L0,8 Z" fill="#c9bdf0"/>
-        </marker>
-      </defs>
-    </svg>
-
-    <p>Rather than simply jumping to solutions, we spent time with our regional IA specialists, internal stakeholders, and customer representatives to align on the challenge before narrowing in on what to build.</p>
+    <figure class="double-diamond">
+      <div class="double-diamond__diagram" data-double-diamond></div>
+      <div class="double-diamond__panel double-diamond__panel--ideate">
+        <div class="double-diamond__text">
+          <p>Rather than simply assume what the challenge was, we spent time with our users and stakeholders to understand and define the challenge.</p>
+          <p>Notice the line beneath the first diamond: this allows us to shape our understanding and iterate.</p>
+          <p>Once the challenge is clearly defined we move to the second diamond.</p>
+        </div>
+      </div>
+      <div class="double-diamond__panel double-diamond__panel--implement">
+        <div class="double-diamond__text">
+          <p>The second diamond is our design phase. We explore concepts and solutions.</p>
+          <p>We rapidly experimented and sought inspiration from elsewhere. We got internal stakeholder feedback.</p>
+          <p>We arrived at a solution and worked with engineer and PM partners to plan implementation and delivery. This included an opt out experience for users.</p>
+        </div>
+      </div>
+    </figure>
   </section>
 
   <section class="case-section">

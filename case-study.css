@@ -193,13 +193,25 @@ body.case-study {
 
 .callout-note strong { color: var(--navy); }
 
-/* Double diamond */
+/* Section heading with a small link beside it */
 
-.diamond-diagram {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 32px 0;
+.heading-with-link {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 20px;
+}
+
+.heading-with-link h2 { margin-bottom: 0; max-width: none; }
+
+.external-link {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--blue-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-bottom: 4px;
 }
 
 /* Findings stat row */
