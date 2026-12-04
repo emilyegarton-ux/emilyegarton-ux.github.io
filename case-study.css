@@ -104,7 +104,7 @@ body.case-study {
   background: #1d1f24;
   border-radius: 14px 14px 0 0;
   padding: 1.6% 1.6% 0;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 3 / 2;  /* matches the 1222x813 screenshot; change if you swap in a different shape */
   overflow: hidden;
   box-shadow: 0 24px 50px rgba(30, 20, 60, 0.18);
 }
