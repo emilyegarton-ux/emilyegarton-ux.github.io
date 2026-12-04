@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Navigation Refresh — Emily Garton</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-study.css">
+</head>
+<body class="case-study">
+
+<div class="wrap">
+  <header class="case-header">
+    <a class="back-btn" href="index.html">←</a>
+    <div class="quote-banner">
+      "Redesigned navigation should feel invisible — the best IA is the one nobody has to think about." <cite>— design principle</cite>
+    </div>
+  </header>
+
+  <section class="case-hero">
+    <span class="case-eyebrow">Information Architecture &amp; UI Design</span>
+    <h1 class="case-title">Future proofing our product navigation</h1>
+
+    <div class="hero-frame">
+      <img src="images/workbench-ia-images/final-design-example.png" alt="Final navigation redesign">
+    </div>
+
+    <div class="quick-details">
+      <div>
+        <h4>My role</h4>
+        <p>UX Lead</p>
+      </div>
+      <div>
+        <h4>Team</h4>
+        <p>1 UX Designer (me)<br>1 developer<br>1 product manager</p>
+      </div>
+      <div>
+        <h4>Tools &amp; Processes</h4>
+        <p>Figma<br>Lean UX</p>
+      </div>
+      <div>
+        <h4>Timeline</h4>
+        <p>Overall: 2 weeks</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <h2>The problem</h2>
+    <p>Our nearly decade-old navigation had grown alongside the product without a redesign to match &mdash; new tools and workflows got bolted onto a structure that was never meant to hold them.</p>
+
+    <div class="image-card">
+      <img src="images/workbench-ia-images/og-nav-example.png" alt="Original Expel navigation">
+      <figcaption>The original navigation, largely unchanged for 5 years</figcaption>
+    </div>
+
+    <div class="opportunity-list">
+      <span class="opportunity-chip">Current nav doesn't scale as we add products</span>
+      <span class="opportunity-chip">Some features are hard to find or rediscover</span>
+      <span class="opportunity-chip">Settings buried multiple levels deep</span>
+      <span class="opportunity-chip">No room to grow as we launch new tools</span>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--discovery">Overview</span>
+    <h2>Process: The double diamond</h2>
+
+    <svg class="diamond-diagram" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
+      <text x="10" y="115" font-family="Poppins, sans-serif" font-size="16" font-weight="600" fill="#1b2440">Challenge</text>
+      <line x1="100" y1="110" x2="150" y2="110" stroke="#c9bdf0" stroke-width="2" marker-end="url(#arrow)"/>
+
+      <polygon points="160,110 280,40 400,110 280,180" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+      <text x="175" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DISCOVER</text>
+      <text x="320" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DEFINE</text>
+
+      <line x1="400" y1="110" x2="450" y2="110" stroke="#c9bdf0" stroke-width="2" marker-end="url(#arrow)"/>
+
+      <polygon points="460,110 580,40 700,110 580,180" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+      <text x="470" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DEVELOP</text>
+      <text x="615" y="70" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1b2440">DELIVER</text>
+
+      <line x1="700" y1="110" x2="750" y2="110" stroke="#c9bdf0" stroke-width="2" marker-end="url(#arrow)"/>
+      <text x="758" y="115" font-family="Poppins, sans-serif" font-size="16" font-weight="600" fill="#1b2440">Outcome</text>
+
+      <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#c9bdf0"/>
+        </marker>
+      </defs>
+    </svg>
+
+    <p>Rather than simply jumping to solutions, we spent time with our regional IA specialists, internal stakeholders, and customer representatives to align on the challenge before narrowing in on what to build.</p>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--discovery">Discovery</span>
+    <h2>Stakeholder Alignment</h2>
+    <p>We paired product leaders with existing research on how customers were navigating the product today, and used it to build a shared case for why the navigation needed to change.</p>
+
+    <div class="image-card">
+      <img src="images/workbench-ia-images/stakeholder-alignment-slides.png" alt="Stakeholder alignment presentation slides">
+      <figcaption>Slides from a working session with stakeholders across the company</figcaption>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--discovery">Discovery</span>
+    <h2>User Research</h2>
+    <p>To make sure our new structure reflected how customers actually think about the product &mdash; not how our org chart is organized &mdash; we ran an open card sort with active users across account sizes and roles.</p>
+
+    <div class="image-card">
+      <img src="images/workbench-ia-images/Card-sort-example.png" alt="Card sort exercise results">
+      <figcaption>Results from our open card sort exercise</figcaption>
+    </div>
+
+    <div class="findings-row">
+      <div class="findings-stat">
+        <div class="stat-number">7</div>
+        <div class="stat-label">categories customers naturally grouped features into</div>
+      </div>
+      <div class="findings-stat">
+        <div class="stat-number">92%</div>
+        <div class="stat-label">agreement on where core features belonged</div>
+      </div>
+      <div class="findings-stat">
+        <div class="stat-number">4</div>
+        <div class="stat-label">features sorted into more than one category</div>
+      </div>
+    </div>
+
+    <p>Some key takeaways from our conversations:</p>
+
+    <div class="quote-row">
+      <div class="quote-bubble">"I want an easier way to see what's actually urgent when I open the app."</div>
+      <div class="quote-bubble">"Which category do I check first? Configurable options would help."</div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--ideate">Ideate</span>
+    <h2>Proposed navigation</h2>
+    <p>With the card sort data as a starting point, we sketched a single top-level grouping and validated it in follow-up sessions.</p>
+
+    <div class="tab-row">
+      <span class="tab-pill active">Dashboard &amp; Overview</span>
+      <span class="tab-pill">Tools</span>
+      <span class="tab-pill">Workflow</span>
+      <span class="tab-pill">Settings</span>
+    </div>
+
+    <div class="nav-columns">
+      <div>
+        <h5>Overview</h5>
+        <ul>
+          <li>Dashboards</li>
+          <li>Phishing analysis</li>
+          <li>Service review</li>
+          <li>Coming</li>
+          <li>SOC Review</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Investigate</h5>
+        <ul>
+          <li>Incidents</li>
+          <li>Investigations</li>
+          <li>Alerts</li>
+          <li>Vulnerabilities</li>
+          <li>Hunts</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Organization settings</h5>
+        <ul>
+          <li>Onboarding</li>
+          <li>Integrations</li>
+          <li>Users</li>
+          <li>Notifications</li>
+          <li>Configurations</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Account settings</h5>
+        <ul>
+          <li>SSO</li>
+          <li>Learning &amp; training</li>
+          <li>My profile</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--ideate">Ideate</span>
+    <h2>Developing visual concepts</h2>
+    <p>One of the most challenging parts of the design phase was taking a big vision and narrowing it to something feasible to build and roll out incrementally.</p>
+
+    <p>Before sketching our own, I looked at how other complex enterprise products handled navigation at this scale.</p>
+
+    <div class="image-row image-row--3">
+      <div class="image-card">
+        <img src="images/workbench-ia-images/gray-example.png" alt="Competitive analysis example one">
+      </div>
+      <div class="image-card">
+        <img src="images/workbench-ia-images/purple-example.png" alt="Competitive analysis example two">
+      </div>
+      <div class="image-card">
+        <img src="images/workbench-ia-images/cs-example.png" alt="Competitive analysis example three">
+      </div>
+    </div>
+
+    <p>From there, I iterated on how the sidebar itself should look and behave &mdash; collapsed, expanded, and at rest.</p>
+
+    <div class="image-card">
+      <img src="images/workbench-ia-images/Group 3639 1.png" alt="Iterating on sidebar navigation design concepts">
+      <figcaption>Iterating on the collapsed, hover, and selected states</figcaption>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--develop">Develop &amp; Deliver</span>
+    <h2>The final concept</h2>
+    <p>Once the design and engineering teams understood the shape and workflow, we were able to pull in more engineering and UX capacity to finalize the concept.</p>
+
+    <div class="image-card">
+      <img src="images/workbench-ia-images/final-design-example.png" alt="Final organization navigation design">
+      <figcaption>The final navigation, live in the product today</figcaption>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--develop">Develop &amp; Deliver</span>
+    <h2>Working with dev partners</h2>
+    <p>Once the design and engineering partners understood the shape and workflow, we mapped out every edge case &mdash; how the drawer behaves alongside the new nav, and what happens to every existing page heading and breadcrumb.</p>
+
+    <div class="image-row image-row--2">
+      <div class="image-card">
+        <img src="images/workbench-ia-images/drawer-specs.png" alt="Drawer behavior specification">
+      </div>
+      <div class="image-card">
+        <img src="images/workbench-ia-images/page-titles-specs.png" alt="Page title and breadcrumb specification">
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <span class="stage-pill stage-pill--outcome">Outcome</span>
+    <h2>Outcomes</h2>
+    <p>The redesigned navigation shipped in phases over two quarters, with usage data validating our card sort findings.</p>
+
+    <div class="outcome-stats">
+      <div class="outcome-stat">
+        <div class="label-top">Findability</div>
+        <div class="big-number">+38%</div>
+      </div>
+      <div class="outcome-stat">
+        <div class="label-top">Support tickets about navigation</div>
+        <div class="big-number">-52%</div>
+      </div>
+      <div class="outcome-stat">
+        <div class="label-top">New tools launched into the nav since</div>
+        <div class="big-number">3</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="case-end">
+    <h2>Thank you for checking out my work.</h2>
+    <a class="badge-pill badge-pill--purple" href="index.html">Back to home</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-left">
+      <p>Let's work together! Get in touch:</p>
+      <p><a href="mailto:emily.e.garton@gmail.com">emily.e.garton@gmail.com</a></p>
+    </div>
+    <div class="footer-right">
+      <p class="footer-label">Emily Garton</p>
+      <p>User Experience Leader</p>
+      <p><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn 🔗</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
