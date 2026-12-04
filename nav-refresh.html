@@ -4,29 +4,42 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Product Navigation Refresh — Emily Garton</title>
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="case-study.css">
-<link rel="stylesheet" href="components/double-diamond.css">
+<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="case-study.css?v=2">
+<link rel="stylesheet" href="components/double-diamond.css?v=2">
 <script src="components/double-diamond.js" defer></script>
 </head>
 <body class="case-study">
 
 <div class="wrap">
   <header class="case-header">
-    <a class="back-btn" href="index.html">←</a>
-    <div class="quote-banner">
-      "Redesigned navigation should feel invisible — the best IA is the one nobody has to think about." <cite>— design principle</cite>
-    </div>
+    <a class="back-btn" href="index.html" aria-label="Back to all work">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <blockquote class="quote-banner">
+      &ldquo;Requirements-driven product definition is a sure-fire way to get 100% of the wrong product launched.&rdquo; <cite>&ndash;Jeff Gothelf, <i>Lean UX</i></cite>
+    </blockquote>
   </header>
 
   <section class="case-hero">
-    <span class="case-eyebrow">Information Architecture &amp; UI Design</span>
-    <h1 class="case-title">Future proofing our product navigation</h1>
-
-    <div class="hero-frame">
-      <img src="images/workbench-ia-images/final-design-example.png" alt="Final navigation redesign">
+    <div class="case-hero__text">
+      <span class="case-eyebrow">Information Architecture &amp; UI Design</span>
+      <h1 class="case-title">Future proofing our product navigation</h1>
+      <p class="case-subtitle">Making room for more product offerings while centering on user needs.</p>
     </div>
 
+    <figure class="case-hero__media">
+      <div class="laptop">
+        <div class="laptop__screen">
+          <img src="images/workbench-ia-images/final-design-example.png" alt="The redesigned product navigation">
+        </div>
+        <div class="laptop__base"></div>
+      </div>
+      <figcaption>After</figcaption>
+    </figure>
+  </section>
+
+  <section class="case-intro">
     <div class="quick-details">
       <div>
         <h4>My role</h4>
