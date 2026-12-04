@@ -402,17 +402,6 @@ body.case-study {
 .reflection-list li { margin-bottom: 12px; }
 .reflection-list strong { color: var(--navy); }
 
-/* Temporary marker for text that still needs your own words */
-.draft-flag {
-  display: inline-block;
-  background: var(--yellow-light);
-  color: #8a6100;
-  font-size: 12px;
-  font-weight: 600;
-  padding: 4px 12px;
-  border-radius: var(--radius-sm);
-  margin: 0 0 12px;
-}
 
 
 .case-end {
