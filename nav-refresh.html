@@ -149,30 +149,31 @@
   </section>
 
   <section class="case-section">
-    <span class="stage-pill stage-pill--ideate">Ideate</span>
+    <span class="stage-pill stage-pill--define">Define</span>
     <h2>Proposed navigation</h2>
-    <p>With the card sort data as a starting point, we sketched a single top-level grouping and validated it in follow-up sessions.</p>
+    <p class="lead-note">With our findings we were able to propose a navigation to begin working with.</p>
 
-    <div class="tab-row">
-      <span class="tab-pill active">Dashboard &amp; Overview</span>
-      <span class="tab-pill">Tools</span>
-      <span class="tab-pill">Workflow</span>
-      <span class="tab-pill">Settings</span>
-    </div>
-
-    <div class="nav-columns">
-      <div>
-        <h5>Overview</h5>
+    <div class="sitemap">
+      <div class="sitemap__group">
+        <div class="sitemap__pill">Metrics/<br>Overview</div>
         <ul>
-          <li>Dashboards</li>
-          <li>Phishing analysis</li>
+          <li>SitRep</li>
+          <li>Phishing report</li>
+          <li>Alerts analysis</li>
           <li>Service review</li>
-          <li>Coming</li>
+          <li>Hunting</li>
           <li>SOC Review</li>
         </ul>
       </div>
-      <div>
-        <h5>Investigate</h5>
+      <div class="sitemap__group">
+        <div class="sitemap__pill">To Do</div>
+        <ul>
+          <li>Remediation</li>
+          <li>Resilience</li>
+        </ul>
+      </div>
+      <div class="sitemap__group">
+        <div class="sitemap__pill">Workflow</div>
         <ul>
           <li>Incidents</li>
           <li>Investigations</li>
@@ -181,23 +182,32 @@
           <li>Hunts</li>
         </ul>
       </div>
-      <div>
-        <h5>Organization settings</h5>
-        <ul>
-          <li>Onboarding</li>
-          <li>Integrations</li>
-          <li>Users</li>
-          <li>Notifications</li>
-          <li>Configurations</li>
-        </ul>
-      </div>
-      <div>
-        <h5>Account settings</h5>
-        <ul>
-          <li>SSO</li>
-          <li>Learning &amp; training</li>
-          <li>My profile</li>
-        </ul>
+      <div class="sitemap__group sitemap__group--settings">
+        <div class="sitemap__pill">Settings</div>
+        <div class="sitemap__split">
+          <div>
+            <h4>Organization settings</h4>
+            <ul>
+              <li>Onboarding</li>
+              <li>Assemblers</li>
+              <li>Auto remediation</li>
+              <li>Organization Context</li>
+              <li>Integration</li>
+              <li>Notifications</li>
+              <li>Phishing</li>
+              <li>Users</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Account settings</h4>
+            <ul>
+              <li>SKUs</li>
+              <li>Metering &amp; Devices</li>
+              <li>My orgs</li>
+              <li>My profile</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
