@@ -276,6 +276,30 @@ body.case-study {
   object-fit: contain;
 }
 
+/* Sketch with green "notes to self" beside it */
+.sketch-notes {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  align-items: start;
+  margin: 28px 0;
+}
+.sketch-notes .image-card { margin: 0; }
+.sketch-notes__note {
+  background: #e3f6e8;
+  border-left: 4px solid #2fa36b;
+  border-radius: 10px;
+  padding: 16px 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #1f5c3d;
+}
+.sketch-notes__note p { margin: 0 0 10px; }
+.sketch-notes__note p:last-child { margin-bottom: 0; }
+@media (max-width: 720px) {
+  .sketch-notes { grid-template-columns: 1fr; }
+}
+
 .callout-note {
   background: #fff;
   border: 1px solid var(--card-border);
