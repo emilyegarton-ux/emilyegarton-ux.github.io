@@ -1,0 +1,40 @@
+# Publishes the portfolio to GitHub Pages every time changes are pushed.
+# Unfinished pages are left out of the live site: list them under "Leave out drafts".
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Copy the site
+        run: |
+          mkdir _site
+          cp -R index.html nav-refresh.html styles.css case-study.css components images _site/
+
+      - name: Leave out drafts
+        run: |
+          rm -rf _site/lean-ux.html _site/images/lean-ux
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4
