@@ -306,6 +306,33 @@ a {
   color: #8a96ad;
 }
 
+/* Card for a case study that isn't published yet */
+.project-card--soon {
+  cursor: default;
+}
+.project-card--soon:hover {
+  transform: none;
+  box-shadow: 0 18px 40px rgba(60, 40, 100, 0.07);
+}
+.project-card--soon .project-thumb,
+.project-card--soon .project-eyebrow,
+.project-card--soon h3,
+.project-card--soon .project-tag {
+  filter: grayscale(1);
+  opacity: 0.45;
+}
+.coming-soon {
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(10px, 3cqw, 13px);
+  font-weight: 500;
+  color: #fff;
+  background: linear-gradient(90deg, #d93bd2, #7b2ff7);
+  border-radius: 999px;
+  padding: 0.8cqw 2.6cqw;
+  margin-bottom: 2.5cqw;
+}
+
 /* Footer */
 
 .site-footer {
