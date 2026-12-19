@@ -263,6 +263,19 @@ body.case-study {
 
 .image-row .image-card { margin: 0; }
 
+/* Equal-size frames for images with different shapes */
+.image-card--framed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+}
+.image-card--framed img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .callout-note {
   background: #fff;
   border: 1px solid var(--card-border);
