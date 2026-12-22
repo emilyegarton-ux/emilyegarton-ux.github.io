@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Using LeanUX to rapidly deliver features — Emily Garton</title>
 <link rel="stylesheet" href="styles.css?v=16">
-<link rel="stylesheet" href="case-study.css?v=15">
+<link rel="stylesheet" href="case-study.css?v=16">
 <link rel="stylesheet" href="components/double-diamond.css?v=2">
 <script src="components/double-diamond.js" defer></script>
 </head>
@@ -193,12 +193,49 @@
 
       <div>
         <p class="lead-note">By filling out a majority of the report, including remediation actions and a timeline of events, all the analyst had to do was determine a few additional exceptions to populate the report. We were able to gain significant time savings, which protected our business&rsquo;s margin.</p>
-        <figure class="image-card">
-          <div class="todo todo-image">Image: final report wireframe. Are the blue notes around it part of the image?</div>
-          <figcaption>Wireframes of final report</figcaption>
-        </figure>
       </div>
     </div>
+
+    <!-- Annotated wireframe. Wide screens: one scalable SVG with notes and
+         dashed arrows. Narrow screens: the image with numbered markers and
+         the same notes as a numbered list. -->
+    <figure class="annotated">
+      <svg class="annotated__wide" viewBox="0 0 1620 1060" role="img" aria-labelledby="annotated-title">
+        <title id="annotated-title">Wireframe of the final BEC report with notes</title>
+        <defs>
+          <marker id="annotated-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+        <image href="images/lean-ux/final-report-wireframe.png" x="378" y="4" width="1236" height="1052"/>
+        <g class="annotated__arrows" marker-end="url(#annotated-arrow)">
+          <path d="M335 718 C420 765 505 705 552 565"/>
+          <path d="M180 845 C260 735 470 735 552 800"/>
+          <path d="M1232 690 C1185 650 1215 480 1255 330"/>
+        </g>
+        <g class="annotated__notes">
+          <text x="25" y="605"><tspan x="25">Graphics pulled</tspan><tspan x="25" dy="30">in from Investigative</tspan><tspan x="25" dy="30">Actions give details</tspan><tspan x="25" dy="30">to Customer about how</tspan><tspan x="25" dy="30">we determined activity</tspan><tspan x="25" dy="30">was malicious</tspan></text>
+          <text x="25" y="880"><tspan x="25">Timeline automatically</tspan><tspan x="25" dy="30">built from various</tspan><tspan x="25" dy="30">timestamps and gives</tspan><tspan x="25" dy="30">a preview of the</tspan><tspan x="25" dy="30">lead alert.</tspan></text>
+          <text x="1240" y="700"><tspan x="1240">Remediations were auto</tspan><tspan x="1240" dy="30">populated based off alerts</tspan><tspan x="1240" dy="30">added to this incident.</tspan></text>
+        </g>
+      </svg>
+
+      <div class="annotated__narrow">
+        <div class="annotated__image">
+          <img src="images/lean-ux/final-report-wireframe.png" alt="Wireframe of the final BEC report: findings summary, login map and chart, alert-to-fix timeline, and suggested remediations">
+          <span class="annotated__marker" style="left:23.8%; top:46.6%">1</span>
+          <span class="annotated__marker" style="left:14.9%; top:76.5%">2</span>
+          <span class="annotated__marker" style="left:79.3%; top:31%">3</span>
+        </div>
+        <ol class="annotated__list">
+          <li>Graphics pulled in from Investigative Actions give details to Customer about how we determined activity was malicious</li>
+          <li>Timeline automatically built from various timestamps and gives a preview of the lead alert.</li>
+          <li>Remediations were auto populated based off alerts added to this incident.</li>
+        </ol>
+      </div>
+
+      <figcaption>Wireframes of final report</figcaption>
+    </figure>
   </section>
 
   <div class="case-end">
