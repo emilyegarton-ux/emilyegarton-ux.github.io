@@ -28,7 +28,7 @@ jobs:
       - name: Copy the site
         run: |
           mkdir _site
-          cp -R index.html nav-refresh.html lean-ux.html styles.css case-study.css components images _site/
+          cp -R index.html nav-refresh.html lean-ux.html leadership.html styles.css case-study.css components images _site/
 
       - name: Leave out drafts
         run: |
