@@ -28,11 +28,13 @@ jobs:
       - name: Copy the site
         run: |
           mkdir _site
-          cp -R index.html nav-refresh.html styles.css case-study.css components images _site/
+          cp -R index.html nav-refresh.html lean-ux.html styles.css case-study.css components images _site/
 
       - name: Leave out drafts
         run: |
-          rm -rf _site/lean-ux.html _site/images/lean-ux
+          # Nothing is a draft right now. To hide an unfinished page, delete it here, e.g.:
+          # rm -rf _site/some-page.html _site/images/some-page
+          true
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
