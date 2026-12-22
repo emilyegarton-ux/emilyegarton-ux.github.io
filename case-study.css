@@ -747,7 +747,13 @@ body.case-study {
 .leader-photo__image {
   position: relative;
   aspect-ratio: 3 / 2;
+  overflow: hidden;
   color: #9640e0; /* "It's me!" note and arrow */
+}
+/* This export of the photo is already tilted about 3 degrees with see-through
+   corners: straighten it and zoom slightly so the corners are cropped away. */
+.leader-photo__image > img.leader-photo__img--tilted {
+  transform: rotate(3deg) scale(1.12);
 }
 .leader-photo__image > img,
 .leader-photo__image > .todo-image {
@@ -768,12 +774,15 @@ body.case-study {
 .leader-photo__arrow path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 2.5;
+  stroke-width: 3.5;
   stroke-dasharray: 10 8;
   stroke-linecap: round;
-  vector-effect: non-scaling-stroke;
 }
-.leader-photo__arrow marker path { stroke: none; }
+.leader-photo__arrow marker path {
+  fill: currentColor;
+  stroke: none;
+  stroke-dasharray: none;
+}
 .leader-photo__me {
   position: absolute;
   left: 4%;
