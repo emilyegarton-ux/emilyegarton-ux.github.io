@@ -261,6 +261,16 @@ body.case-study {
 .image-row--3 { grid-template-columns: repeat(3, 1fr); }
 .image-row--2 { grid-template-columns: repeat(2, 1fr); }
 
+/* 3 per row, with a shorter last row centered */
+.image-row--centered {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.image-row--centered > * {
+  flex: 0 0 calc((100% - 40px) / 3);
+}
+
 .image-row .image-card { margin: 0; }
 
 /* Equal-size frames for images with different shapes */
@@ -599,6 +609,7 @@ body.case-study {
 @media (max-width: 860px) {
   .quick-details { grid-template-columns: repeat(2, 1fr); }
   .image-row--3, .image-row--2 { grid-template-columns: 1fr; }
+  .image-row--centered > * { flex-basis: 100%; }
   .findings-row, .findings-row--2 { grid-template-columns: 1fr; }
   .quote-row { grid-template-columns: 1fr; }
   .back-btn { position: static; }
