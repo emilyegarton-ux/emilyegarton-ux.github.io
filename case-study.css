@@ -628,17 +628,31 @@ body.case-study {
   .quote-banner { text-align: left; padding: 14px 20px; font-size: 14px; }
 }
 
-/* Annotated wireframe (LeanUX outcomes) */
+/* Annotated wireframe (LeanUX outcomes).
+   The notes column to the left of the image lives in the empty space under
+   the stats, so this only works while .outcome-split is two columns. */
 .annotated {
   container-type: inline-size;
-  margin: 40px 0 0;
-  background: #fff;
-  border-radius: var(--radius-md);
-  box-shadow: 0 18px 40px rgba(60, 40, 100, 0.07);
-  padding: 28px 28px 20px;
+  margin: 32px 0 0;
   color: #9640e0; /* notes and arrows: 5.1:1 contrast on white */
 }
-.annotated__wide { display: block; width: 100%; height: auto; }
+.annotated__wide { position: relative; }
+.annotated__wide > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(60, 40, 100, 0.12);
+}
+.annotated__overlay {
+  position: absolute;
+  top: 0;
+  left: -30.58%;   /* 378 / 1236: room for the notes beside the image */
+  width: 130.58%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
 .annotated__arrows path {
   fill: none;
   stroke: currentColor;
@@ -648,7 +662,7 @@ body.case-study {
 }
 .annotated__notes text {
   font-family: 'Poppins', sans-serif;
-  font-size: 22px;
+  font-size: 25px;
   font-weight: 600;
   fill: currentColor;
 }
@@ -657,16 +671,27 @@ body.case-study {
   font-size: 13px;
   color: var(--text-muted);
   text-align: center;
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
-/* Too narrow for readable notes beside the image: switch to markers + list */
-@container (max-width: 900px) {
+/* Too small for readable floating notes, or no room beside the image:
+   switch to numbered markers + list */
+@container (max-width: 600px) {
+  .annotated__wide { display: none; }
+  .annotated__narrow { display: block; }
+}
+@media (max-width: 760px) {
   .annotated__wide { display: none; }
   .annotated__narrow { display: block; }
 }
 .annotated__image { position: relative; }
-.annotated__image img { display: block; width: 100%; height: auto; }
+.annotated__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 12px 30px rgba(60, 40, 100, 0.12);
+}
 .annotated__marker {
   position: absolute;
   transform: translate(-50%, -50%);
@@ -691,3 +716,12 @@ body.case-study {
   line-height: 1.45;
 }
 .annotated__list li + li { margin-top: 10px; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
